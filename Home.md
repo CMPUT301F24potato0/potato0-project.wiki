@@ -15,7 +15,7 @@ How It Works:
 
 * Ongoing Management: Organizers can monitor the sign-up process and handle cancellations, allowing new applicants to be drawn as needed.
 
-* This lottery system enhances accessibility by giving users the opportunity to express interest without time constraints.
+This lottery system enhances accessibility by giving users the opportunity to express interest without time constraints.
 
 # Team
 ## Members:
