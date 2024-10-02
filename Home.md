@@ -17,19 +17,19 @@ How It Works:
 
 This lottery system enhances accessibility by giving users the opportunity to express interest without time constraints.
 
-# Team
+# Meet the Team
 ## Members:
-Chirayu Shah
+[Chirayu Shah](https://github.com/cshah25)
 
-Karan Venkitadri
+[Karan Venkitadri](https://github.com/K21V)
 
-Edward Gallardo
+[Edward Gallardo](https://github.com/EdwardGallardo)
 
-Maxim Cherkasov
+[Maxim Cherkasov](https://github.com/maxim-cher)
 
-Victor Manuel Agundez Carrazco
+[Victor Manuel Agundez Carrazco](https://github.com/carrandez)
 
-Dzhan Maks He
+[Dzhan Maks He](https://github.com/dzhanmaksuofa)
 
 ## Project Manager:
 Tina the TA
