@@ -1,9 +1,10 @@
 # Welcome to the potato0-project wiki!
 
-Project:
+## Project:
 An event lottery system. TODO: Add description
 
-# Team Member:
+# Team
+## Members:
 Chirayu Shah
 
 Karan Venkitadri
@@ -16,30 +17,29 @@ Victor Manuel Agundez Carrazco
 
 Dzhan Maks He
 
-Project Manager:
+## Project Manager:
 Tina the TA
 
-Client:
+## Client:
 Hazel Campbell (Professor)
 
-Story Points:
-Level 1
+# Backlog Description
+## Story Points:
 
-Level 2
+* Level 1
 
-Level 3
+* Level 2
 
-Level 4
+* Level 3
 
-Level 5
+* Level 4
 
-Risk Level:
-Level 1
+* Level 5
 
-Level 2
+## Risk Level:
 
-Level 3
+* Low
 
-Level 4
+* Medium
 
-Level 5
+* High
