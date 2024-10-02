@@ -1,11 +1,16 @@
-Welcome to the potato0-project wiki!
+# Welcome to the potato0-project wiki!
 
-Team:
+# Team Member:
 Chirayu Shah
+
 Karan Venkitadri
+
 Edward Gallardo
+
 Maxim Cherkasov
+
 Victor Manuel Agundez Carrazco
+
 Dzhan Maks He
 
 Project Manager:
