@@ -1,5 +1,8 @@
 # Welcome to the potato0-project wiki!
 
+Project:
+An event lottery system. TODO: Add description
+
 # Team Member:
 Chirayu Shah
 
@@ -18,9 +21,6 @@ Tina the TA
 
 Client:
 Hazel Campbell (Professor)
-
-Project:
-An event lottery system. TODO: Add description
 
 Story Points:
 Level 1
