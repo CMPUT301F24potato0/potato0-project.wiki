@@ -130,16 +130,16 @@ Hazel Campbell (Professor)
 
 ## Story Points:
 
-* Level 1
+* Level 1 = easy to manage, doesn't take a big amount of time to fully implement
 
-* Level 2
+* Level 2 = moderate to manage, take a considerable amount of time to fully implement
 
-* Level 3
+* Level 3 = hard to manage, take a great amount of time to fully implement
 
 ## Risk Level:
 
-* Low
+* Low = It is something not important that can improve the project experience
 
-* Medium
+* Medium = It is function that improve greatly project experience but that not are essential to the project purpose
 
-* High
+* High = It is essentially to the project purpose
