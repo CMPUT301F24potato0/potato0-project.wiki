@@ -40,6 +40,22 @@ Hazel Campbell (Professor)
 # App Functionalities
 
 ## Story:
+## Story Points:
+
+* Level 1 = easy to manage, doesn't take a big amount of time to fully implement
+
+* Level 2 = moderate to manage, take a considerable amount of time to fully implement
+
+* Level 3 = hard to manage, take a great amount of time to fully implement
+
+## Risk Level:
+
+* Low = It is something not important that can improve the project experience
+
+* Medium = It is function that improve greatly project experience but that not are essential to the project purpose
+
+* High = It is essentially to the project purpose
+
 ### User side
 
 * US 01.01.01 As an entrant, I want to join the waiting list for a specific event
@@ -127,19 +143,3 @@ Hazel Campbell (Professor)
 * US 03.06.01 As an administrator, I want to be able to browse images.
 
 * US 03.07.01 As an administrator I want to remove facilities that violate app policy
-
-## Story Points:
-
-* Level 1 = easy to manage, doesn't take a big amount of time to fully implement
-
-* Level 2 = moderate to manage, take a considerable amount of time to fully implement
-
-* Level 3 = hard to manage, take a great amount of time to fully implement
-
-## Risk Level:
-
-* Low = It is something not important that can improve the project experience
-
-* Medium = It is function that improve greatly project experience but that not are essential to the project purpose
-
-* High = It is essentially to the project purpose
