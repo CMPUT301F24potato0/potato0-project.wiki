@@ -42,5 +42,14 @@ The documentation includes:
 | :--: |
 ||
 
+| Event class| Collaborators |
+| :--: | :--: |
+|Manages and stores event details and poster image
+|Contains waitlist, waitlist capacity and event capacity
+|Manages event statuses (open, closed, completed)
+|Contains the information of waitlisted entrants
+| Allows organizer to accept or deny a selected entrant manually
+| Allows entrant to accept or deny invitation
+
 
 
