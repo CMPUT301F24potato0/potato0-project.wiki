@@ -15,5 +15,6 @@ The documentation includes:
 | ---------------------------------------| --------------- |
 | Manage and store user profile          | FirebaseService |
 | Manage and store notification settings |   ImageHandler  |
-|----------------------------------------|--------------- |
+
+| User Back Page |
 | User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
