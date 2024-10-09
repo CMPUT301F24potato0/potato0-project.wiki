@@ -97,8 +97,6 @@ The documentation includes:
 | :--: |
 | Generates default profile pictures for users | User |
 
-___
-
 | AvatarImageGenerator back page |
 | :--: |
 ||
