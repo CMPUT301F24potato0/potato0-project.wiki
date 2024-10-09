@@ -11,8 +11,7 @@ The documentation includes:
 
 ***
 # CRC Cards
-
-| User |
-|:---:|
-|-Manage and Stores User profile details | FireBase Service|
-|-Manages and Stores notification settings | ImageHandler|
+| User                                   |
+| -------------------------------------- |
+| Manage and store user profile          | FirebaseService |
+| Manage and store notification settings | ImageHandler |
