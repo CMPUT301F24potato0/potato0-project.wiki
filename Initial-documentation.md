@@ -12,6 +12,8 @@ The documentation includes:
 ***
 # CRC Cards
 | User Class | Collaborators |
-| ---------------------------------------|---------------- |
+| ---------------------------------------| --------------- |
 | Manage and store user profile          | FirebaseService |
-| Manage and store notification settings | ImageHandler |
+| Manage and store notification settings |   ImageHandler  |
+|------------------------------------------------------- |
+| User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
