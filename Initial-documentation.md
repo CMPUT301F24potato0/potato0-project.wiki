@@ -31,4 +31,16 @@ The documentation includes:
 | :--: |
 | Inherits User class |
 
+| Admin Class | Collaborators |
+| :---: | :---: |
+|-Can delete events | Events |
+|Can remove profiles | Firebase Services |
+|Can remove images and QR codes ||
+|Can remove facilities ||
+
+| Admin back page |
+| :--: |
+||
+
+
 
