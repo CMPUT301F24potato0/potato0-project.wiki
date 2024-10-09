@@ -12,20 +12,20 @@ The documentation includes:
 ***
 # CRC Cards
 | User Class | Collaborators |
-| ---------------------------------------| --------------- |
-| Manage and store user profile          | FirebaseService |
-| Manage and store notification settings |   ImageHandler  |
-|Can join/unjoin waitlist of events      | Event           |
-|Can accept/deny invitation to events    | |
+| :---: | :---: |
+| Manage and store user profile | FirebaseService |
+| Manage and store notification settings | ImageHandler |
+| Can join/unjoin waitlist of events | Event |
+| Can accept/deny invitation to events | |
 
 | User Back Page |
-| --------------- |
+| :---: |
 | User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
 
 | Organizer Class | Collaborators
 | :---: | :---: |
 | Manages and creates events| User|
-| Can create facilities| |
+| Can create facilities||
 
 | Organizer back page |
 | :--: |
@@ -33,7 +33,7 @@ The documentation includes:
 
 | Admin Class | Collaborators |
 | :---: | :---: |
-|-Can delete events | Events |
+|Can delete events | Events |
 |Can remove profiles | Firebase Services |
 |Can remove images and QR codes ||
 |Can remove facilities ||
@@ -44,12 +44,16 @@ The documentation includes:
 
 | Event class| Collaborators |
 | :--: | :--: |
-|Manages and stores event details and poster image
-|Contains waitlist, waitlist capacity and event capacity
-|Manages event statuses (open, closed, completed)
-|Contains the information of waitlisted entrants
-| Allows organizer to accept or deny a selected entrant manually
-| Allows entrant to accept or deny invitation
+| Manages and stores event details and poster image | User |
+| Contains waitlist, waitlist capacity and event capacity | Organizer |
+| Manages event statuses (open, closed, completed) | ImageHandler |
+| Contains the information of waitlisted entrants | QRLibrary|
+| Allows organizer to accept or deny a selected entrant manually |LotterySystem |
+| Allows entrant to accept or deny invitation ||
+
+| Event back page|
+| :--: |
+| Event details include event description, facility, and QR code|
 
 
 
