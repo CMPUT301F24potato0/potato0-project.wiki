@@ -22,3 +22,13 @@ The documentation includes:
 | --------------- |
 | User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
 
+| Organizer Class | Collaborators
+| :---: | :---: |
+| Manages and creates events| User|
+| Can create facilities| |
+
+| Organizer back page |
+| :--: |
+| Inherits User class |
+
+
