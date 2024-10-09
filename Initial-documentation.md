@@ -16,4 +16,3 @@ The documentation includes:
 |:---:|:---:|
 |-Manage and Stores User profile details   | FireBase Service|
 |-Manages and Stores notification settings | ImageHandler|
-|------------------------------------------------------------|
