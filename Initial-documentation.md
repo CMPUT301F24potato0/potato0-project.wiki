@@ -92,6 +92,7 @@ The documentation includes:
 | LotterySystem back page |
 | :--: |
 ||
+___
 
 | AvatarImageGenerator class | Collaborators |
 | :--: | :--: |
