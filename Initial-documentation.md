@@ -56,7 +56,7 @@ The documentation includes:
 | Event details include event description, facility, and QR code|
 
 | QRLibrary class | Collaborators |
-| :--: |
+| :--: | :--: |
 | External library for handling QR code generation and scanning ||
 
 | QRLibrary back page |
@@ -64,7 +64,7 @@ The documentation includes:
 ||
 
 | ImageHandler class | Collaborators |
-| :--: |
+| :--: | :--: |
 | Handles gets and sets for images | User |
 || Event |
 
@@ -73,7 +73,7 @@ The documentation includes:
 ||
 
 | FirebaseService class | Collaborators |
-| :--: |
+| :--: | :--: |
 | Handles reads and writes to the database | User |
 | Handles popup notifications sent from the database | Organizer |
 | Handles geolocation services | Event |
@@ -84,7 +84,7 @@ The documentation includes:
 ||
 
 | LotterySystem class | Collaborators |
-| :--: |
+| :--: | :--: |
 | Executes the lottery algorithm by sampling a specified amount of waitlisted entrants | Event |
 | Manages the selection and reselection of entrants | User |
 
@@ -94,7 +94,7 @@ The documentation includes:
 ||
 
 | AvatarImageGenerator class | Collaborators |
-| :--: |
+| :--: | :--: |
 | Generates default profile pictures for users | User |
 
 | AvatarImageGenerator back page |
