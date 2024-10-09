@@ -51,9 +51,58 @@ The documentation includes:
 | Allows organizer to accept or deny a selected entrant manually |LotterySystem |
 | Allows entrant to accept or deny invitation ||
 
-| Event back page|
+| Event back page |
 | :--: |
 | Event details include event description, facility, and QR code|
+
+| QRLibrary class | Collaborators |
+| :--: |
+| External library for handling QR code generation and scanning ||
+
+| QRLibrary back page |
+| :--: |
+||
+
+| ImageHandler class | Collaborators |
+| :--: |
+| Handles gets and sets for images | User |
+|| Event |
+
+| ImageHandler back page |
+| :--: |
+||
+
+| FirebaseService class | Collaborators |
+| :--: |
+| Handles reads and writes to the database | User |
+| Handles popup notifications sent from the database | Organizer |
+| Handles geolocation services | Event |
+|| Admin |
+
+| FirebaseService back page |
+| :--: |
+||
+
+| LotterySystem class | Collaborators |
+| :--: |
+| Executes the lottery algorithm by sampling a specified amount of waitlisted entrants | Event |
+| Manages the selection and reselection of entrants | User |
+
+
+| LotterySystem back page |
+| :--: |
+||
+
+| AvatarImageGenerator class | Collaborators |
+| :--: |
+| Generates default profile pictures for users | User |
+
+___
+
+| AvatarImageGenerator back page |
+| :--: |
+||
+
 
 
 
