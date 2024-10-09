@@ -22,6 +22,8 @@ The documentation includes:
 | :---: |
 | User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
 
+___
+
 | Organizer Class | Collaborators
 | :---: | :---: |
 | Manages and creates events| User|
@@ -30,6 +32,8 @@ The documentation includes:
 | Organizer back page |
 | :--: |
 | Inherits User class |
+
+___
 
 | Admin Class | Collaborators |
 | :---: | :---: |
@@ -41,6 +45,8 @@ The documentation includes:
 | Admin back page |
 | :--: |
 ||
+
+___
 
 | Event class| Collaborators |
 | :--: | :--: |
@@ -55,6 +61,8 @@ The documentation includes:
 | :--: |
 | Event details include event description, facility, and QR code|
 
+___
+
 | QRLibrary class | Collaborators |
 | :--: | :--: |
 | External library for handling QR code generation and scanning ||
@@ -62,6 +70,8 @@ The documentation includes:
 | QRLibrary back page |
 | :--: |
 ||
+
+___
 
 | ImageHandler class | Collaborators |
 | :--: | :--: |
@@ -71,6 +81,8 @@ The documentation includes:
 | ImageHandler back page |
 | :--: |
 ||
+
+___
 
 | FirebaseService class | Collaborators |
 | :--: | :--: |
@@ -83,6 +95,8 @@ The documentation includes:
 | :--: |
 ||
 
+___
+
 | LotterySystem class | Collaborators |
 | :--: | :--: |
 | Executes the lottery algorithm by sampling a specified amount of waitlisted entrants | Event |
@@ -92,6 +106,7 @@ The documentation includes:
 | LotterySystem back page |
 | :--: |
 ||
+
 ___
 
 | AvatarImageGenerator class | Collaborators |
