@@ -38,9 +38,9 @@ Tina (TA)
 Hazel Campbell (Professor)
 
 # Project Part 2
-[User Stories and Description]()
-[UI Mockups]()
-[CRC Cards]()
+* [Initial Documentation](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-part-2-Initial-documentation)
+This page contains the CRC cards, UI Mockups, Project Backlog link, Description of Story points and Risk Levels, and Storyboard Sequences
+
 
 # Project Part 3
 
