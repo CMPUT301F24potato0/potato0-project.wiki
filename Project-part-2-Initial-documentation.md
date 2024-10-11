@@ -8,7 +8,7 @@ The documentation includes:
 * [UI/UX mockups]()
 * [Story Points and Risk Levels](#story-points)
 * [Storyboard Sequences]()
-* [CRC Cards](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-part-2-Initial-documentation#crc-cards)
+* [CRC Cards](#crc-cards)
 
 ***
 # UI/UX mockups
