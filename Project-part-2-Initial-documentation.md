@@ -6,6 +6,7 @@ The documentation includes:
 
 * [Product Backlog](https://github.com/orgs/CMPUT301F24potato0/projects/3)
 * [UI/UX mockups]()
+* [Story Points and Risk Levels](#story-points)
 * [Storyboard Sequences]()
 * [CRC Cards](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-part-2-Initial-documentation#crc-cards)
 
