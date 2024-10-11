@@ -19,7 +19,7 @@ This lottery system enhances accessibility by giving users the opportunity to ex
 
 # Meet the Team
 ## Members:
-[Chirayu Shah: cshah1]https://github.com/cshah25)
+[Chirayu Shah: cshah1](https://github.com/cshah25)
 
 [Karan Venkitadri: kvenkita](https://github.com/K21V)
 
