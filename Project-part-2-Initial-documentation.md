@@ -124,7 +124,6 @@ ___
 
 # App Functionalities
 
-## Story:
 ## Story Points:
 
 * Level 1 = easy to manage, doesn't take a big amount of time to fully implement
@@ -141,6 +140,8 @@ ___
 
 * High = It is essentially to the project purpose
 
+
+## User Stories:
 ### User side
 
 * US 01.01.01 As an entrant, I want to join the waiting list for a specific event
