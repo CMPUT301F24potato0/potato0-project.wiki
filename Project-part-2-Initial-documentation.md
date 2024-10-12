@@ -146,7 +146,7 @@ ___
 
 * US 01.01.01 As an entrant, I want to join the waiting list for a specific event
 
-* US 01.01.02 As an entrant, I want to unjoin a waiting list for a specific event
+* US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 
 * US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 
@@ -176,15 +176,21 @@ ___
 
 * US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password
 
+* US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation
+
 ### Organizer side
 
-* US 02.01.01 As a an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
+* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
 
-* US 02.01.04 As an organizer I want to store hash data of the generated QR code in my database
+* US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
+
+* US 02.01.03 As an organizer, I want to create and manage my facility profile
 
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
 
 * US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
+
+* US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event
 
 * US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
@@ -198,19 +204,19 @@ ___
 
 * US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
 
-* US 02.06.03 As an organizer I want to view a list of all chosen entrants who are invited to apply
+* US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply
 
-* US 02.06.03 As an organizer I want to see a list of all the canceled entrants
+* US 02.06.02 As an organizer I want to see a list of all the cancelled entrants
 
-* US 02.06.04 As an organizer I want to see a final list of entrants who enrolled for the event
+* US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event
 
-* US 02.06.05 As an organizer I want to cancel entrants that declined signing up for the event
+* US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
 
 * US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
 
 * US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
-* US 02.07.03 As an organizer I want to send a notification to all canceled entrants
+* US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 
 ### Admin Side
 
