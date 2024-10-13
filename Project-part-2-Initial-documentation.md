@@ -12,6 +12,9 @@ The documentation includes:
 
 ***
 # UI/UX mockups
+## User Stories:
+## Admin Stories:
+![Admin Stories](https://github.com/user-attachments/assets/e613cf2a-80a2-4eb4-976c-f7d74bbbbcac)
 
 # CRC Cards
 | User Class | Collaborators |
