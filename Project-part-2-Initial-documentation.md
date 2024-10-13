@@ -13,7 +13,7 @@ The documentation includes:
 ***
 # UI/UX mockups
 ## User Stories:
-![User Stories](https://github.com/user-attachments/assets/b97fda5e-c733-4d3c-a08c-6ac7a07988fc)
+![User Stories](https://github.com/user-attachments/assets/1a3969d0-21e5-495b-b3e5-51228a379625)
 ## Admin Stories:
 ![Admin Stories](https://github.com/user-attachments/assets/e613cf2a-80a2-4eb4-976c-f7d74bbbbcac)
 
