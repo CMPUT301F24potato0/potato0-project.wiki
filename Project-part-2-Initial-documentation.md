@@ -5,13 +5,13 @@ This page links the initial planning for the product.
 The documentation includes:
 
 * [Product Backlog](https://github.com/orgs/CMPUT301F24potato0/projects/3)
-* [UI/UX mockups](#UI/UX-mockups)
+* [UI mockups](#ui-mockups)
 * [Story Points and Risk Levels](#story-points)
 * [Storyboard Sequences]()
 * [CRC Cards](#crc-cards)
 
 ***
-# UI/UX mockups
+# UI mockups
 ## User Stories:
 ![User Stories](https://github.com/user-attachments/assets/1a3969d0-21e5-495b-b3e5-51228a379625)
 ## Admin Stories:
