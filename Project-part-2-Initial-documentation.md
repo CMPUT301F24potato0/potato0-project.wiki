@@ -10,9 +10,9 @@ The documentation includes:
 * [CRC Cards](#crc-cards)
 
 ***
-# UI mockups
+# UI mock ups
 ## Admin
-![Admin UI Mockups](https://github.com/user-attachments/assets/0369e841-c5f0-4636-aad1-900eedca29a9)
+![Admin UI Mocks stories](https://github.com/user-attachments/assets/cbf1e12e-86d8-439e-a98a-edda3344b243)
 # Stories
 ## User Stories:
 ![User Stories](https://github.com/user-attachments/assets/1a3969d0-21e5-495b-b3e5-51228a379625)
