@@ -11,6 +11,9 @@ The documentation includes:
 
 ***
 # UI mockups
+## Admin
+![Admin UI Mockups](https://github.com/user-attachments/assets/0369e841-c5f0-4636-aad1-900eedca29a9)
+# Stories
 ## User Stories:
 ![User Stories](https://github.com/user-attachments/assets/1a3969d0-21e5-495b-b3e5-51228a379625)
 ## Admin Stories:
