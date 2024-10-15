@@ -31,12 +31,9 @@ ___
 |Can remove profiles | Firebase Services |
 |Can remove images and QR codes ||
 |Can remove facilities ||
-
-| Admin back page |
-| :--: |
-||
-
 ___
+
+
 
 | Event class| Collaborators |
 | :--: | :--: |
@@ -57,20 +54,12 @@ ___
 | :--: | :--: |
 | External library for handling QR code generation and scanning ||
 
-| QRLibrary back page |
-| :--: |
-||
-
 ___
 
 | ImageHandler class | Collaborators |
 | :--: | :--: |
 | Handles gets and sets for images | User |
 || Event |
-
-| ImageHandler back page |
-| :--: |
-||
 
 ___
 
@@ -81,9 +70,6 @@ ___
 | Handles geolocation services | Event |
 || Admin |
 
-| FirebaseService back page |
-| :--: |
-||
 
 ___
 
@@ -92,18 +78,9 @@ ___
 | Executes the lottery algorithm by sampling a specified amount of waitlisted entrants | Event |
 | Manages the selection and reselection of entrants | User |
 
-
-| LotterySystem back page |
-| :--: |
-||
-
 ___
 
 | AvatarImageGenerator class | Collaborators |
 | :--: | :--: |
 | Generates default profile pictures for users | User |
-
-| AvatarImageGenerator back page |
-| :--: |
-||
 
