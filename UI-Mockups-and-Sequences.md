@@ -13,4 +13,4 @@
 ## Organizer Stories:
 ![Organizer Sequences](https://github.com/user-attachments/assets/9258df4a-f55a-4f35-8c13-ea3d3b806fb3)
 ## Admin Stories:
-![Admin Sequences](https://github.com/user-attachments/assets/f496f7af-0280-40cc-a79f-e6677a193d01)
+![Admin Sequences](https://github.com/user-attachments/assets/5e910df5-571f-46e9-bfd1-18fda3218aa7)
