@@ -11,8 +11,6 @@ The documentation includes:
 
 ***
 
-# App Functionalities
-
 ## Story Points:
 
 * Level 1 = easy to manage, doesn't take a big amount of time to fully implement (1-2 hours)
