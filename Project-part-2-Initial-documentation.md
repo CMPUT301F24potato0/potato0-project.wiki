@@ -17,7 +17,8 @@ The documentation includes:
 ## User Stories:
 ![User sequences](https://github.com/user-attachments/assets/193b9e70-9ebc-483b-a2b1-38f34b14528a)
 ## Admin Stories:
-![Admin Stories](https://github.com/user-attachments/assets/e613cf2a-80a2-4eb4-976c-f7d74bbbbcac)
+![Admin Sequences](https://github.com/user-attachments/assets/90ba6e13-08a5-4907-8929-0afb529fc610)
+
 
 # CRC Cards
 | User Class | Collaborators |
