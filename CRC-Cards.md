@@ -1,6 +1,3 @@
-# CRC Cards
-
-# CRC Cards
 | User Class | Collaborators |
 | :---: | :---: |
 | Manage and store user profile | FirebaseService |
