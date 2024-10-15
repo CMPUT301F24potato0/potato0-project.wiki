@@ -9,7 +9,7 @@
 
 # Sequences
 ## User Stories:
-![User Sequences](https://github.com/user-attachments/assets/fab5e8ec-e26f-4e6d-8ed1-1d3f2a319bb8)
+![User Sequences](https://github.com/user-attachments/assets/d7efdc00-21a9-4da5-a448-2697ee817a65)
 ## Organizer Stories:
 ![Organizer Sequences](https://github.com/user-attachments/assets/383870c9-ba13-4af0-8473-a79a813cd594)
 ## Admin Stories:
