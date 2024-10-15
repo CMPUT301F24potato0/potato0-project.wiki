@@ -15,7 +15,7 @@ The documentation includes:
 ![Admin UI Mocks stories](https://github.com/user-attachments/assets/cbf1e12e-86d8-439e-a98a-edda3344b243)
 # Stories
 ## User Stories:
-![User sequences](https://github.com/user-attachments/assets/193b9e70-9ebc-483b-a2b1-38f34b14528a)
+![User Sequences](https://github.com/user-attachments/assets/e91bebc5-ba53-4f9f-9132-eaa8c164542e)
 ## Admin Stories:
 ![Admin Sequences](https://github.com/user-attachments/assets/90ba6e13-08a5-4907-8929-0afb529fc610)
 
