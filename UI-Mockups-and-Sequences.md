@@ -1,4 +1,5 @@
 # UI mock ups
+* [Link to home page](https://github.com/CMPUT301F24potato0/potato0-project/wiki)
 * [Fragments](#fragments)
 * [Sequences](#sequences)
 ***
