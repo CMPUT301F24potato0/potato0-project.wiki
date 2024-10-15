@@ -1,3 +1,4 @@
+* [Link to home page](https://github.com/CMPUT301F24potato0/potato0-project/wiki)
 | User Class | Collaborators |
 | :---: | :---: |
 | Manage and store user profile | FirebaseService |
