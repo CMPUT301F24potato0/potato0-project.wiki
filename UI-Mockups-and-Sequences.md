@@ -1,4 +1,8 @@
 # UI mock ups
+* [Fragments](#fragments)
+* [Sequences](#sequences)
+***
+# Fragments
 ## Admin
 ![Admin UI Mocks stories](https://github.com/user-attachments/assets/cbf1e12e-86d8-439e-a98a-edda3344b243)
 
