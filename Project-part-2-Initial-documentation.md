@@ -16,8 +16,10 @@ The documentation includes:
 # Stories
 ## User Stories:
 ![User Sequences](https://github.com/user-attachments/assets/e91bebc5-ba53-4f9f-9132-eaa8c164542e)
+## Organizer Stories:
+![Organizer Sequences](https://github.com/user-attachments/assets/5febf224-929d-44b7-9cb9-e746d4a5006a)
 ## Admin Stories:
-![Admin Sequences](https://github.com/user-attachments/assets/90ba6e13-08a5-4907-8929-0afb529fc610)
+![Admin Sequences](https://github.com/user-attachments/assets/3a2de857-fbd1-45d9-97ee-9741fce5766f)
 
 
 # CRC Cards
