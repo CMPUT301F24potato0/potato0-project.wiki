@@ -84,7 +84,7 @@ ___
 | :--: | :--: |
 | Generates default profile pictures for users | User |
 
-__
+___
 
 | User Class | Collaborators |pendejo | pendejo 2 |
 | :---: | :---: | :---: | :---: |
