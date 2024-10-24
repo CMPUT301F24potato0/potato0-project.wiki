@@ -86,9 +86,13 @@ ___
 
 ___
 
-| User Class | Collaborators |pendejo | pendejo 2 |
+October  15, 2024
+
+| Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Manage and store user profile | FirebaseService | hola | hola |
-| Manage and store notification settings | ImageHandler | hola | hola |
-| Can join/unjoin waitlist of events | Event | hola | hola |
-| Can accept/deny invitation to events | | hola | hola |
+| Edward| CRC cards and organizer sequences | CRC cards and organizer sequences are finish |  |
+| Karan | UI storyboard | UI storyboard is complete | hola |
+| Maxim | Organizer sequences CRC cards | CRC cards and organizer sequences are finish |  |
+| Maks | | Organizer sequences | Organizer sequences are finish | |
+| Victor | | User sequences | User sequences are finish | |
+| Rayu | | admin sequences | admin sequences are complete | |
