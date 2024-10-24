@@ -87,7 +87,7 @@ ___
 __
 
 | User Class | Collaborators |pendejo | pendejo 2 |
-| :---: | :---: | | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 | Manage and store user profile | FirebaseService | hola | hola |
 | Manage and store notification settings | ImageHandler | hola | hola |
 | Can join/unjoin waitlist of events | Event | hola | hola |
