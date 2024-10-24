@@ -86,13 +86,25 @@ ___
 
 ___
 
-October  15, 2024
+Week of October  15, 2024
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| CRC cards and organizer sequences | CRC cards and organizer sequences are finish |  |
-| Karan | UI storyboard | UI storyboard is complete | hola |
+| Karan | UI storyboard | UI storyboard is complete |  |
 | Maxim | Organizer sequences CRC cards | CRC cards and organizer sequences are finish |  |
 | Maks | Organizer sequences | Organizer sequences are finish | |
 | Victor | User sequences | User sequences are finish | |
 | Rayu | admin sequences | admin sequences are complete | | 
+
+
+Week of October 22, 2024
+
+| Name | Plan to do |What's finish | Review |
+| :---: | :---: | :---: | :---: |
+| Edward| Organizer Stories 2.1.1 and 2.1.2 | |  |
+| Karan | Organizer Stories 2.1.1 and 2.1.2  |  |  |
+| Maxim | Organizer Stories 2.5.1, 2.7.1 and 2.7.2 |  |  |
+| Maks | Organizer Stories 2.5.1, 2.7.1 and 2.7.2 |  | |
+| Victor | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | | |
+| Rayu | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | | | 
