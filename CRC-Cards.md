@@ -84,3 +84,11 @@ ___
 | :--: | :--: |
 | Generates default profile pictures for users | User |
 
+__
+
+| User Class | Collaborators |pendejo | pendejo 2 |
+| :---: | :---: | | :---: | :---: |
+| Manage and store user profile | FirebaseService | hola | hola |
+| Manage and store notification settings | ImageHandler | hola | hola |
+| Can join/unjoin waitlist of events | Event | hola | hola |
+| Can accept/deny invitation to events | | hola | hola |
