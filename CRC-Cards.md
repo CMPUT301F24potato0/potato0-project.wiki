@@ -86,7 +86,9 @@ ___
 
 ___
 
-Week of October  15, 2024
+**Weekly Sprint**
+
+**October 14 - October 20**
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
@@ -98,7 +100,7 @@ Week of October  15, 2024
 | Rayu | admin sequences | admin sequences are complete | | 
 
 
-Week of October 22, 2024
+**October 21 - October 27**
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
