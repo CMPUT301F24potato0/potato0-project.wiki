@@ -93,6 +93,6 @@ October  15, 2024
 | Edward| CRC cards and organizer sequences | CRC cards and organizer sequences are finish |  |
 | Karan | UI storyboard | UI storyboard is complete | hola |
 | Maxim | Organizer sequences CRC cards | CRC cards and organizer sequences are finish |  |
-| Maks | | Organizer sequences | Organizer sequences are finish | |
-| Victor | | User sequences | User sequences are finish | |
-| Rayu | | admin sequences | admin sequences are complete | |
+| Maks | Organizer sequences | Organizer sequences are finish | |
+| Victor | User sequences | User sequences are finish | |
+| Rayu | admin sequences | admin sequences are complete | | 
