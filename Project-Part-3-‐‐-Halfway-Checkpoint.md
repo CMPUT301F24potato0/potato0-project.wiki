@@ -1,4 +1,4 @@
-* Weekly Sprints
+# Weekly Sprints
 
 **October 14 - October 20**
 
