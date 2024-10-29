@@ -37,3 +37,12 @@ Date: 22/10/2024
 Time: 2 hours
 
 Notes: We discuss about the story points, how is the progress and if everyone have some difficulties or problems so everyone can help. The profile user stories where merge to the main program, the scan and notification functionalities are almost finish.
+
+| Name | Plan to do |What's finish | Review |
+| :---: | :---: | :---: | :---: |
+| Edward| Organizer Stories 2.1.1 and 2.1.2, User Stories 1.6.1 and 1.6.2 | Almost finished 1.6.1 and 1.6.2, and most of organiser UI |  |
+| Karan | Organizer Stories 2.1.1 and 2.1.2, User Stories 1.6.1 and 1.6.2 | Almost finished 1.6.1 and 1.6.2, and most of organiser UI |  |
+| Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Almost finished configuring the notifications, have to implement the system into main branch |  |
+| Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Almost finished configuring the notifications, have to implement the system into main branch |  |
+| Victor | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | |
+| Chirayu | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | | 
