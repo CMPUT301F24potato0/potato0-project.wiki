@@ -11,9 +11,12 @@
 | Victor | User sequences | User sequences are finish | |
 | Chirayu | Admin sequences | admin sequences are complete | | 
 
+**Meeting Notes**
+
 Date: 17/10/2024
 
 Time: 2 hours
+
 Notes: Double checking halfway story points, dividing the group into groups of 2 for easier task handling, Dividing the story points between the 3 groups for easier and faster cooperation
 
 **October 21 - October 27**
@@ -27,6 +30,10 @@ Notes: Double checking halfway story points, dividing the group into groups of 2
 | Victor | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | |
 | Chirayu | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | | 
 
+**Meeting Notes**
+
 Date: 22/10/2024
+
 Time: 2 hours
+
 Notes: We discuss about the story points, how is the progress and if everyone have some difficulties or problems so everyone can help. The profile user stories where merge to the main program, the scan and notification functionalities are almost finish.
