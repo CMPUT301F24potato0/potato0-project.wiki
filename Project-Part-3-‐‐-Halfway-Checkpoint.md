@@ -12,6 +12,7 @@
 | Chirayu | Admin sequences | admin sequences are complete | | 
 
 Date: 17/10/2024
+
 Time: 2 hours
 Notes: Double checking halfway story points, dividing the group into groups of 2 for easier task handling, Dividing the story points between the 3 groups for easier and faster cooperation
 
