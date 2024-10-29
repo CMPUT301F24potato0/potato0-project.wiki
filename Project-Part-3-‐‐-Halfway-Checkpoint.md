@@ -16,8 +16,8 @@
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward| Organizer Stories 2.1.1 and 2.1.2 | |  |
-| Karan | Organizer Stories 2.1.1 and 2.1.2  |  |  |
+| Edward| Organizer Stories 2.1.1 and 2.1.2 | | Almost finished 1.6.1 and 1.6.2, and most of organiser UI |
+| Karan | Organizer Stories 2.1.1 and 2.1.2  |  | Almost finished 1.6.1 and 1.6.2, and most of organiser UI |
 | Maxim | Organizer Stories 2.5.1, 2.7.1 and 2.7.2 |  |  |
 | Maks | Organizer Stories 2.5.1, 2.7.1 and 2.7.2 |  | |
 | Victor | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | |
