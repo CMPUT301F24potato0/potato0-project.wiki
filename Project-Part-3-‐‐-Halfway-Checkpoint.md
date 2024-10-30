@@ -42,8 +42,8 @@ Notes: We discuss about the story points, how is the progress and if everyone ha
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward|  Organizer Stories 2.1.1, User Stories 1.6.1 and 1.6.2, 2.1.3,  |  |  |
-| Karan | Organizer Stories 2.1.1, User Stories 1.6.1 and 1.6.2, 2.1.3 |  |  |
+| Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  |  |  |
+| Karan | Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2 |  |  |
 | Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 |  |  |
 | Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 |  |  |
 | Victor | User Stories 1.1.1, 1.1.2 |  | |
