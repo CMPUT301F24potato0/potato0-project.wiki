@@ -8,10 +8,6 @@
 | Can join/unjoin waitlist of events | Event |
 | Can accept/deny invitation to events | |
 
-| User Back Page |
-| :---: |
-| User contains 2 ArrayList of Event Objects (one for each wait listed and enrolled events) |
-
 ___
 
 | Organizer Class | Collaborators
