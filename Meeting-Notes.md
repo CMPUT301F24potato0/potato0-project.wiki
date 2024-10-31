@@ -1,19 +1,19 @@
 
 
-#**Date: 17/10/2024**
+# **Date: 17/10/2024**
 
 Time: 2 hours
 
 Notes: Double checking halfway story points, dividing the group into groups of 2 for easier task handling, Dividing the story points between the 3 groups for easier and faster cooperation
 
 
-#**Date: 22/10/2024**
+# **Date: 22/10/2024**
 
 Time: 2 hours
 
 Notes: We discuss about the story points, how is the progress and if everyone have some difficulties or problems so everyone can help. The profile user stories where merge to the main program, the scan and notification functionalities are almost finish.
 
-**Date: 29/10/2024**
+# **Date: 29/10/2024**
 
 Time: 2 hours
 
