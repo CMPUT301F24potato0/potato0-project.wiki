@@ -28,3 +28,14 @@ User story should be in a separate screen and sequences should not have a lot of
 
 Put the completed user stories on the right in the UI mockup and sequences
 
+# **Date: 02/11/2024**
+
+Time: 6.5 hours
+
+Notes: Talk about update of the user sequences and the UML
+
+The user sequences were change according to the feedback from part 2
+
+When talking about the UML we discuss about how to represent the relation in UML format
+
+The rest of the time, we spend working on the project and communicating any type of problem we had
