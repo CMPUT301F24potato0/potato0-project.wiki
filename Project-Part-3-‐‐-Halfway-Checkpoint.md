@@ -29,7 +29,7 @@
 | :---: | :---: | :---: | :---: |
 | Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  |  |  |
 | Karan | Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2 |  |  |
-| Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 |  |  |
-| Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 |  |  |
+| Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
+| Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
 | Victor | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | |
 | Chirayu | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | | 
