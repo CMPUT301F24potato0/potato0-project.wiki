@@ -23,7 +23,7 @@
 | Victor | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | |
 | Chirayu | User Stories 1.1.1, 1.1.2, 1.2.1 and 1.2.2 | 1.2.1, 1.2.2 Done | | 
 
-**October 28 - December 03**
+**October 28 - November 03**
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
@@ -33,3 +33,17 @@
 | Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
 | Victor | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | |
 | Chirayu | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | | 
+
+
+
+**November 04 - November 11**
+
+| Name | Plan to do |What's finish | Review |
+| :---: | :---: | :---: | :---: |
+| Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  | Finish 16.1 and 1.6.2, UI of organizer done |  |
+| Karan | Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2 | Finish 16.1 and 1.6.2, UI of organizer done |  |
+| Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
+| Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
+| Victor | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | |
+| Chirayu | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | | 
+
