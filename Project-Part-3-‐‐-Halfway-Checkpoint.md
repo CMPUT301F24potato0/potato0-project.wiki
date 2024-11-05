@@ -40,10 +40,10 @@
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  | Finish 16.1 and 1.6.2, UI of organizer done |  |
-| Karan | Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2 | Finish 16.1 and 1.6.2, UI of organizer done |  |
-| Maxim | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
-| Maks | Organizer Stories 2.5.1, 2.7.1, 2.7.2 and 2.7.3 | Notification systems done, need to implement it into the "testing" branch |  |
-| Victor | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | |
-| Chirayu | User Stories 1.1.1, 1.1.2 | finish 1.1.1 and 1.1.2 | | 
+| Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  | finishing 2.1.3, 2.3.1, 1.6.1, 1.6.2, 2.1.1 |  |
+| Karan |  |  |  |
+| Maxim | Working/Planning 2.7.3, 2.7.1, 2.7.2, 2.5.1, 1.4.1, 1.5.3, 1.5.2 | Finishing 1.4.3 |  |
+| Maks | Test Cases, Javadocs |  |  |
+| Victor | User Stories 1.1.1, 1.1.2 | finishing 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2| |
+| Chirayu | User Stories 1.1.1, 1.1.2 | finishing 2.1.3, 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2, 1.6.1, 1.6.2, 2.1.1| | 
 
