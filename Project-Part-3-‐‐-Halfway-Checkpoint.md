@@ -43,7 +43,7 @@
 | Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  | finishing 2.1.3, 2.3.1, 1.6.1, 1.6.2, 2.1.1 |  |
 | Karan |  |  |  |
 | Maxim | Working/Planning 2.7.3, 2.7.1, 2.7.2, 2.5.1, 1.4.1, 1.5.3, 1.5.2 | Finishing 1.4.3 |  |
-| Maks | Test Cases, Javadocs |  |  |
+| Maks | Test Cases, UML|  |  |
 | Victor | Fixing bugs | finishing 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2| |
 | Chirayu | Fixing bugs, Javadocs | finishing 2.1.3, 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2, 1.6.1, 1.6.2, 2.1.1| | 
 
