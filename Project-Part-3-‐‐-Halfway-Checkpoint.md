@@ -41,7 +41,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward|  Organizer Stories 2.1.1, 2.1.3 User Stories 1.6.1 and 1.6.2  | finishing 2.1.3, 2.3.1, 1.6.1, 1.6.2, 2.1.1 |  |
-| Karan | Help with organizer stories, add counters of entrants for lists|  |  |
+| Karan | Help with organizer stories, add counter for lists|  |  |
 | Maxim | Working/Planning 2.5.1, 1.5.3, 1.5.2 | Finishing 1.4.3,2.7.3, 2.7.1, 2.7.2, 1.4.1 |  |
 | Maks | Test Cases, UML|  |  |
 | Victor | Fixing bugs | finishing 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2| |
