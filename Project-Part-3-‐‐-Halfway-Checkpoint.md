@@ -1,5 +1,5 @@
 [UML](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UML)
-
+[Storyboard Sequences](#storyboard-sequences)
 # Weekly Sprints
 
 **October 14 - October 20**
