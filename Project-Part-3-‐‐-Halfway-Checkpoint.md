@@ -55,4 +55,6 @@
 ## Storyboard Sequences
 ### Try opening this image in a new tab if the image is unreadable
 ![Storyboard](https://github.com/user-attachments/assets/2eb3d1d3-53f0-4275-84b9-5a8076747dab)
-
+## Mockups
+### Try opening this image in a new tab if the image is unreadable
+![User Mockup(1)](https://github.com/user-attachments/assets/7afd937d-29c9-4bf5-9e2a-2c5d4459b9ce)
