@@ -60,13 +60,13 @@ Questiong about automatic testing
 
 how to test notifications - permissions?
 
-	if you are the user and you send notifications, it need to be show somewhere in our app (a test to send it to yourselves) - 
+	-if you are the user and you send notifications, it need to be show somewhere in our app (a test to send it to yourselves) - 
 
 Ask about testing about firebase - 
 
-	checking the connections to firebase - (creating a mock firebase) (not recommended)
+	-checking the connections to firebase - (creating a mock firebase) (not recommended)
 
-	fetch information from firebase to check if the program does what it should do (recommended?)
+	-fetch information from firebase to check if the program does what it should do (recommended?)
 
 Fancy or non basic features meant for part 4.
 
