@@ -1,4 +1,4 @@
-# [UML](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UML)
+[UML](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UML)
 
 # Weekly Sprints
 
