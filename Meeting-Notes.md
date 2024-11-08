@@ -60,13 +60,13 @@ Questiong about automatic testing
 
 how to test notifications - permissions?
 
---if you are the user and you send notifications, it need to be show somewhere in our app (a test to send it to yourselves) - 
+------if you are the user and you send notifications, it need to be show somewhere in our app (a test to send it to yourselves) - 
 
 Ask about testing about firebase - 
 
---checking the connections to firebase - (creating a mock firebase) (not recommended)
+------checking the connections to firebase - (creating a mock firebase) (not recommended)
 
---fetch information from firebase to check if the program does what it should do (recommended?)
+------fetch information from firebase to check if the program does what it should do (recommended?)
 
 Fancy or non basic features meant for part 4.
 
@@ -74,18 +74,3 @@ Fancy or non basic features meant for part 4.
 waitiing list bug - doesn't actualize, when someone join and unjoin when the waitinglist view is open
 
 before you make a pull request, you have to merge for main first (each feature one at the time, so main doesn't get behind)
-
-Waitlist
-    Remove
-
-Chosen
-    Cancel
-
-Cancelled
-    Only View
-
-Invited
-    Cancel
-
-Enrolled
-    View
