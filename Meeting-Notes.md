@@ -39,3 +39,53 @@ The user sequences were change according to the feedback from part 2
 When talking about the UML we discuss about how to represent the relation in UML format
 
 The rest of the time, we spend working on the project and communicating any type of problem we had
+
+# **Date: 05/11/2024**
+
+Time: 2.5 hours
+
+contributions, if we have concern over work, we need to use the sprint planning to show somehow is effortless
+
+ask the ta when you don't understand some information
+
+Maxim talks about his contributions
+
+our programs has some bugs but the mayority of our half-way points are implemented (we only have to solve the bugs)
+
+notifications - bug, we ask the ta to know how to implemented
+
+if we open our app we receive the fragment to allow notification (just one time)
+
+Questiong about automatic testing
+
+how to test notifications - permissions?
+
+	if you are the user and you send notifications, it need to be show somewhere in our app (a test to send it to yourselves) - 
+
+Ask about testing about firebase - 
+
+	checking the connections to firebase - (creating a mock firebase) (not recommended)
+
+	fetch information from firebase to check if the program does what it should do (recommended?)
+
+Fancy or non basic features meant for part 4.
+
+
+waitiing list bug - doesn't actualize, when someone join and unjoin when the waitinglist view is open
+
+before you make a pull request, you have to merge for main first (each feature one at the time, so main doesn't get behind)
+
+Waitlist
+    Remove
+
+Chosen
+    Cancel
+
+Cancelled
+    Only View
+
+Invited
+    Cancel
+
+Enrolled
+    View
