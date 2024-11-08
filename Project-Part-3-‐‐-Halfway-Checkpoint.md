@@ -49,3 +49,8 @@
 | Victor | Fixing bugs | finishing 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2| |
 | Chirayu | Fixing bugs, Javadocs | finishing 2.1.3, 1.7.1, 1.8.1, 1.2.1, 1.2.2, 1.1.1, 1.1.2, 1.6.1, 1.6.2, 2.1.1| | 
 
+
+# User Sequences and Mockups
+## Storyboard Sequences
+![Storyboard](https://github.com/user-attachments/assets/2eb3d1d3-53f0-4275-84b9-5a8076747dab)
+
