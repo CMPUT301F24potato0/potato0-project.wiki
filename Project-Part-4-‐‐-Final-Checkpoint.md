@@ -2,9 +2,9 @@
 
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward|  |  |  |
+| Edward| Geolocation |  |  |
 | Karan |  |  |  |
-| Maxim |  |  |  |
-| Maks |  |  | |
-| Victor |  |  | |
-| Chirayu |  |  | | 
+| Maxim | Work on the pictures in the program |  |  |
+| Maks | Admin UI |  | |
+| Victor | Geolocation |  | |
+| Chirayu | Work on the pictures in the program and geolocation |  | | 
