@@ -16,7 +16,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| 2.2.2 |  |  |
-| Karan | |  |  |
+| Karan |Help with Admin Stories |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories |  |  |
 | Victor | |   |  |
