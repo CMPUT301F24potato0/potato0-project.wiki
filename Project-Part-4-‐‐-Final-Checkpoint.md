@@ -4,7 +4,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| Geolocation |  |  |
-| Karan | Admin Stories and Geolocation |  |  |
+| Karan | Admin Stories and Geolocation | Finished Admin UI except UI for images  |  |
 | Maxim | Work on the pictures in the program |  |  |
 | Maks | Admin UI |  |  |
 | Victor | Geolocation |  |  |
