@@ -18,6 +18,6 @@
 | Edward| 2.2.2 |  |  |
 | Karan |Help with Admin Stories |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
-| Maks  | All Admin Stories |  |  |
+| Maks  | All Admin Stories and testing|  |  |
 | Victor | Help with images stories |   |  |
 | Chirayu | making the UX nicer and figure out Firebase Storage |  |  | 
