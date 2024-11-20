@@ -14,7 +14,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| 2.2.2 |  |  |
-| Karan |Help with Admin Stories |  |  |
+| Karan |Help with Admin Stories, UML, and Figma |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and testing|  |  |
 | Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |   |  |
