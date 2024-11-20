@@ -8,7 +8,7 @@
 | Maxim | Work on the pictures in the program | Updated notifications UI |  |
 | Maks | Admin Stories | Progress in Admin Sotires |  |
 | Victor | AdminUI| finish AdminUI and implement UI into the program  |  |
-| Chirayu | Work on the pictures with Maxim |  |  | 
+| Chirayu | Work on the pictures with Maxim | Fixing bugs and finished javadocs |  | 
 
 **November 17 - November 23**
 
@@ -20,4 +20,4 @@
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and testing|  |  |
 | Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |   |  |
-| Chirayu | making the UX nicer and figure out Firebase Storage | Fixing bugs and finished javadocs |  | 
+| Chirayu | making the UX nicer and figure out Firebase Storage |  |  | 
