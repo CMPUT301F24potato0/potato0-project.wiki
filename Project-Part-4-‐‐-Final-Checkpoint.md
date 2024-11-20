@@ -1,6 +1,6 @@
-**November 11 - November 15**
-
 # Weekly Sprints
+
+**November 11 - November 15**
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| Geolocation | Added location retrieval when a user chooses to enter a geolocation-required event |  |
