@@ -3,7 +3,7 @@
 # Weekly Sprints
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward| Geolocation |  |  |
+| Edward| Geolocation | Added location retrieval when a user chooses to enter a geolocation-required event |  |
 | Karan | AdminUI | Finished Admin UI except UI for images  |  |
 | Maxim | Work on the pictures in the program | Updated notifications UI |  |
 | Maks | Admin Stories | Progress in Admin Sotires |  |
