@@ -11,8 +11,6 @@
 | Chirayu | Work on the pictures with Maxim | Fixing bugs and finished javadocs |  | 
 
 **November 17 - November 23**
-
-# Weekly Sprints
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| 2.2.2 |  |  |
