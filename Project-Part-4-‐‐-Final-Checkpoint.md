@@ -19,5 +19,5 @@
 | Karan |Help with Admin Stories |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories |  |  |
-| Victor | |   |  |
+| Victor |  |   |  |
 | Chirayu | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 and making the UX nicer |  |  | 
