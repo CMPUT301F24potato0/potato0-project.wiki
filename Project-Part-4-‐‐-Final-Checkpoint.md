@@ -18,6 +18,6 @@
 | Edward| 2.2.2 |  |  |
 | Karan | |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4,2 |  |  |
-| Maks  |  |  |  |
+| Maks  | All Admin Stories |  |  |
 | Victor | |   |  |
 | Chirayu | |  |  | 
