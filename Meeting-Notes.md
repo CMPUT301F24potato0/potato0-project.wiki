@@ -74,3 +74,18 @@ Fancy or non basic features meant for part 4.
 waitiing list bug - doesn't actualize, when someone join and unjoin when the waitinglist view is open
 
 before you make a pull request, you have to merge for main first (each feature one at the time, so main doesn't get behind)
+
+# **Date: 19/11/2024**
+
+Time: 2 hours
+
+- Need to sample only after deadline. (Add check for the deadline on the draw sample button)
+- Fix waitlist limit and user tries to join anyway.
+- Add a new dialog when clicking the draw sample that will show the stats for waiting list (why?)
+- Draw Sample fix
+- API key secrets (new googleJson file?) / Gift card instead of credit card
+- Ask the prof about exterior ressources (google services)
+- THURSDAY STRICT LIMIT
+- Update spring planning next week
+- Be almost done by next week
+
