@@ -98,3 +98,52 @@
 | Adapt event data for display in a list view. | EventModel |
 | Manage event-specific UI in lists. | Firebase Firestore |
 
+| **FacilityArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt facility data for display in a list view. | FacilityModel |
+| Manage facility-specific UI in lists. | Firebase Firestore |
+
+| **FacilityModel** | **Collaborators** |
+| :---: | :---: |
+| Represent facility data, including details and capacity. | Firebase Firestore |
+| Manage facility operations like creation and updates. | UserModel |
+
+| **RemoteUserRef** | **Collaborators** |
+| :---: | :---: |
+| Represent a lightweight reference to a user for lists. | UserModel |
+| Store basic user information for events. | Firebase Firestore |
+
+| **UserArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt user data for display in a list view. | UserModel |
+| Manage user-specific UI in lists. | Firebase Firestore |
+
+| **UserModel** | **Collaborators** |
+| :---: | :---: |
+| Represent user data, including profile and notifications. | Firebase Firestore |
+| Manage user operations like profile updates and event actions. | EventModel |
+
+| **FcmNotificationSender** | **Collaborators** |
+| :---: | :---: |
+| Handle the sending of notifications via Firebase Cloud Messaging. | Firebase Firestore |
+
+| **NotificationFragmentAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt notification data for display in a list view. | NotificationsFragment |
+| Manage notification-specific UI. | Firebase Firestore |
+
+| **NotificationsFragment** | **Collaborators** |
+| :---: | :---: |
+| Display and manage notifications for the user. | UserModel |
+| Allow users to interact with notifications (e.g., mark as read). | Firebase Firestore |
+
+| **PushNotificationService** | **Collaborators** |
+| :---: | :---: |
+| Handle the delivery of push notifications to the device. | Firebase Firestore |
+
+| **SendNotification** | **Collaborators** |
+| :---: | :---: |
+| Manage sending custom notifications to users. | UserModel |
+| Allow targeting of specific users or groups. | Firebase Firestore |
+
+
