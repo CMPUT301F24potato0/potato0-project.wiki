@@ -1,78 +1,51 @@
-* [Link to home page](https://github.com/CMPUT301F24potato0/potato0-project/wiki)
-
-
-| AdminFacilityDetailsFragment | Collaborators |
+| **AdminFacilityDetailsFragment** | **Collaborators** |
 | :---: | :---: |
-| Manage the facility details UI fragment for the admin. | AdminFacilitiesFragment|
-| Display and update facility details.e and store notification settings | FacilityModel |
-| | Firebase Firestore |
+| Manage the facility details UI fragment for the admin. | AdminFacilitiesFragment |
+| Display and update facility details. | FacilityModel |
+|  | Firebase Firestore |
 
-___
-
-| AdminGenericFragment | Collaborators
+| **AdminGenericFragment** | **Collaborators** |
 | :---: | :---: |
-| Provide a generic fragment structure for admin-related tasks.| AdminImagesFragment|
-| Serve as a template or superclass for specific admin fragments.|AdminUsersFragment|
+| Provide a generic fragment structure for admin-related tasks. | AdminImagesFragment |
+| Serve as a template or superclass for specific admin fragments. | AdminUsersFragment |
 
-___
-
-| Admin Class | Collaborators |
+| **AdminImagesFragment** | **Collaborators** |
 | :---: | :---: |
-|Can delete events | Events |
-|Can remove profiles | Firebase Services |
-|Can remove images and QR codes ||
-|Can remove facilities ||
-___
+| Handle uploading and displaying images related to admin tasks. | Firebase Firestore |
+| Provide UI and logic for image management. | AdminGenericFragment |
 
+| **AdminMainActivity** | **Collaborators** |
+| :---: | :---: |
+| Manage the main activity logic and navigation for the admin interface. | AdminUsersFragment |
+| Serve as the entry point for admin-related tasks. | AdminEventsFragment |
+|  | Firebase Firestore |
 
+| **AdminUserDetailsFragment** | **Collaborators** |
+| :---: | :---: |
+| Display and update details of a specific user in the admin interface. | UserModel |
+| Provide UI interactions for editing user information. | AdminUsersFragment |
+|  | Firebase Firestore |
 
-| Event class| Collaborators |
-| :--: | :--: |
-| Manages and stores event details and poster image | User |
-| Contains waitlist, waitlist capacity and event capacity | Organizer |
-| Manages event statuses (open, closed, completed) | ImageHandler |
-| Contains the information of waitlisted entrants | QRLibrary|
-| Allows organizer to accept or deny a selected entrant manually |LotterySystem |
-| Allows entrant to accept or deny invitation ||
+| **AdminUsersFragment** | **Collaborators** |
+| :---: | :---: |
+| Manage a list of users for the admin to view and interact with. | AdminUserDetailsFragment |
+| Provide UI for managing user actions (add/edit/delete). | UserModel |
+|  | Firebase Firestore |
 
-| Event back page |
-| :--: |
-| Event details include event description, facility, and QR code|
+| **AdminEventDetailsActivity** | **Collaborators** |
+| :---: | :---: |
+| Display detailed information about a specific event for the admin. | EventModel |
+| Allow admins to view or edit event details. | AdminEventsFragment |
+|  | Firebase Firestore |
 
-___
+| **AdminEventsFragment** | **Collaborators** |
+| :---: | :---: |
+| Manage and display a list of events for the admin to interact with. | AdminEventDetailsActivity |
+| Provide UI for adding or modifying events. | EventModel |
+|  | Firebase Firestore |
 
-| QRLibrary class | Collaborators |
-| :--: | :--: |
-| External library for handling QR code generation and scanning ||
-
-___
-
-| ImageHandler class | Collaborators |
-| :--: | :--: |
-| Handles gets and sets for images | User |
-|| Event |
-
-___
-
-| FirebaseService class | Collaborators |
-| :--: | :--: |
-| Handles reads and writes to the database | User |
-| Handles popup notifications sent from the database | Organizer |
-| Handles geolocation services | Event |
-|| Admin |
-
-
-___
-
-| LotterySystem class | Collaborators |
-| :--: | :--: |
-| Executes the lottery algorithm by sampling a specified amount of waitlisted entrants | Event |
-| Manages the selection and reselection of entrants | User |
-
-___
-
-| AvatarImageGenerator class | Collaborators |
-| :--: | :--: |
-| Generates default profile pictures for users | User |
-
-___
+| **AdminFacilitiesFragment** | **Collaborators** |
+| :---: | :---: |
+| Manage and display a list of facilities for the admin. | AdminFacilityDetailsFragment |
+| Allow admins to view, add, or edit facility information. | FacilityModel |
+|  | Firebase Firestore |
