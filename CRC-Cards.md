@@ -9,14 +9,10 @@
 
 ___
 
-| Organizer Class | Collaborators
+| AdminGenericFragment | Collaborators
 | :---: | :---: |
-| Manages and creates events| User|
-| Can create facilities||
-
-| Organizer back page |
-| :--: |
-| Inherits User class |
+| Provide a generic fragment structure for admin-related tasks.| AdminImagesFragment|
+| Serve as a template or superclass for specific admin fragments.|AdminUsersFragment|
 
 ___
 
