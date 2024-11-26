@@ -49,3 +49,52 @@
 | Manage and display a list of facilities for the admin. | AdminFacilityDetailsFragment |
 | Allow admins to view, add, or edit facility information. | FacilityModel |
 |  | Firebase Firestore |
+
+| **EventEntrantActivity** | **Collaborators** |
+| :---: | :---: |
+| Manage activities related to event entrants. | EventModel |
+| Display entrant information and manage their participation. | Firebase Firestore |
+
+| **geo_requirement_dialog** | **Collaborators** |
+| :---: | :---: |
+| Handle geolocation requirements for events. | EventModel |
+| Display dialog to manage geolocation-based participation. | Firebase Firestore |
+
+| **MyBroadcastReceiver** | **Collaborators** |
+| :---: | :---: |
+| Listen for and handle system broadcast events. | None |
+
+| **ProfileFragment** | **Collaborators** |
+| :---: | :---: |
+| Display and update user profile information. | UserModel |
+| Manage user-related operations and data. | Firebase Firestore |
+
+| **qr_code_dialog** | **Collaborators** |
+| :---: | :---: |
+| Display QR code for event details or participation. | EventModel |
+
+| **ScanFragment** | **Collaborators** |
+| :---: | :---: |
+| Provide QR code scanning functionality. | EventModel |
+| Handle scanned data for event participation. | Firebase Firestore |
+
+| **WaitlistedEventsFragment** | **Collaborators** |
+| :---: | :---: |
+| Display and manage events where the user is on the waitlist. | EventModel |
+| Allow users to leave or view waitlist details. | Firebase Firestore |
+
+| **WaitlistEventAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt waitlist data for display in a list view. | EventModel |
+| Manage event waitlist entries and their UI representation. | Firebase Firestore |
+
+| **EventModel** | **Collaborators** |
+| :---: | :---: |
+| Represent event data, including details and participant lists. | Firebase Firestore |
+| Manage event operations like enrollment, waitlisting, and invitations. | UserModel |
+
+| **EventsArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt event data for display in a list view. | EventModel |
+| Manage event-specific UI in lists. | Firebase Firestore |
+
