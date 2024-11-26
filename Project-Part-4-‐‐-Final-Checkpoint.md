@@ -27,5 +27,5 @@
 | Karan | Finish UML and Update Figma  |  |  |
 | Maxim | Add UI features, find bugs, find edge cases, Figma | Finished images (1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2) |
 | Maks  |  |  |  |
-| Victor |   |   |  |
+| Victor | Updating UI, Figma, UML, find bugs  |   |  |
 | Chirayu | Intent Tests and Fixing bugs and edge cases | UI Looks nicer & Redid intent tests almost done |  |
