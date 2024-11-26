@@ -17,7 +17,7 @@
 | Karan |Help with Admin Stories, UML, CRC cards and Figma | CRC cards done. UML done except for multiplicities|  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and testing|  |  |
-| Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2, UML and Figma, UX nicer |   |  |
+| Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2, UX nicer and update javadocs to fulfill the feedback | update javadocs with the feedback, Ux nicer done  |  |
 | Chirayu | making the UX nicer and figure out Firebase Storage |  |  | 
 
 **November 24 - November 30**
