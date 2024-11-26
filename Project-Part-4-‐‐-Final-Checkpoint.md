@@ -14,7 +14,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| 2.2.2 , UX nicer| 0.2.02.02 |  |
-| Karan |Help with Admin Stories, UML, CRC cards and Figma |  |  |
+| Karan |Help with Admin Stories, UML, CRC cards and Figma | CRC cards done. UML done except for multiplicities|  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and testing|  |  |
 | Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2, UML and Figma, UX nicer |   |  |
@@ -24,7 +24,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Update changes to lists in sampling/lottery system, Added removal of entrant status of deleted users |  |
-| Karan |  |  |  |
+| Karan | Finish UML and Update Figma  |  |  |
 | Maxim |  |  |  |
 | Maks  |  |  |  |
 | Victor |   |   |  |
