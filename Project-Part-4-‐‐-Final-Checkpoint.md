@@ -23,7 +23,7 @@
 **November 24 - November 30**
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Added removal of entrant status of deleted users |  |
+| Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Update changes to lists in sampling/lottery system, Added removal of entrant status of deleted users |  |
 | Karan |  |  |  |
 | Maxim |  |  |  |
 | Maks  |  |  |  |
