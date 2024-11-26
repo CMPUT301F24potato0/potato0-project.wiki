@@ -13,7 +13,7 @@
 **November 17 - November 23**
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward| 2.2.2 , UX nicer|  |  |
+| Edward| 2.2.2 , UX nicer| 0.2.02.02 |  |
 | Karan |Help with Admin Stories, UML, CRC cards and Figma |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and testing|  |  |
@@ -23,7 +23,7 @@
 **November 24 - November 30**
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
-| Edward|  |  |  |
+| Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Added removal of entrant status of deleted users |  |
 | Karan |  |  |  |
 | Maxim |  |  |  |
 | Maks  |  |  |  |
