@@ -196,5 +196,46 @@
 | Adapt enrolled participant data for display in a list view. | EventModel |
 | Manage UI representation of enrolled participants. | Firebase Firestore |
 
+| **EventOrganizerActivity** | **Collaborators** |
+| :---: | :---: |
+| Manage organizer-specific tasks for an event. | EventModel |
+| Provide UI to interact with event participants and details. | Firebase Firestore |
+
+| **EventWaitlistActivity** | **Collaborators** |
+| :---: | :---: |
+| Display and manage the event waitlist. | EventModel |
+| Provide functionality to draw samples from the waitlist. | Firebase Firestore |
+
+| **FacilityDetailsDialogueFragment** | **Collaborators** |
+| :---: | :---: |
+| Display a dialog to create or edit facility details. | FacilityModel |
+| Allow customization of facility parameters. | Firebase Firestore |
+
+| **InvitedListActivity** | **Collaborators** |
+| :---: | :---: |
+| Display a list of users invited to an event. | EventModel |
+| Provide options for interacting with invited participants. | Firebase Firestore |
+
+| **InvitedListArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt invited participant data for display in a list view. | EventModel |
+| Manage UI representation of invited participants. | Firebase Firestore |
+
+| **LotterySystem** | **Collaborators** |
+| :---: | :---: |
+| Perform random selection of entrants from a list. | EventModel |
+| Handle sampling logic for event lotteries. | Firebase Firestore |
+
+| **FacilityFragment** | **Collaborators** |
+| :---: | :---: |
+| Manage facilities associated with the current user. | FacilityModel |
+| Display a list of events linked to a facility. | Firebase Firestore |
+
+| **MainActivity** | **Collaborators** |
+| :---: | :---: |
+| Serve as the main entry point for the app. | UserModel |
+| Manage navigation and user authentication. | Firebase Firestore |
+
+
 
 
