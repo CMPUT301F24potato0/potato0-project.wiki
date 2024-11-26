@@ -146,4 +146,55 @@
 | Manage sending custom notifications to users. | UserModel |
 | Allow targeting of specific users or groups. | Firebase Firestore |
 
+| **SendNotificationDialog** | **Collaborators** |
+| :---: | :---: |
+| Display a dialog for sending notifications to users or groups. | UserModel |
+| Allow the customization and confirmation of notifications. | Firebase Firestore |
+
+| **SubscribeToTopic** | **Collaborators** |
+| :---: | :---: |
+| Manage subscription of users to notification topics. | Firebase Firestore |
+| Allow grouping of users for targeted notifications. | UserModel |
+
+| **UnsubscribeFromTopic** | **Collaborators** |
+| :---: | :---: |
+| Manage unsubscription of users from notification topics. | Firebase Firestore |
+| Allow users to opt-out of specific notifications. | UserModel |
+
+| **CancelledListActivity** | **Collaborators** |
+| :---: | :---: |
+| Display a list of users who have canceled their participation in an event. | EventModel |
+| Provide options for managing canceled participants. | Firebase Firestore |
+
+| **CancelledListArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt canceled user data for display in a list view. | EventModel |
+| Manage UI representation of canceled participants. | Firebase Firestore |
+
+| **ChosenEntrantsAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt chosen entrant data for display in a list view. | EventModel |
+| Manage UI representation of chosen participants. | Firebase Firestore |
+
+| **ChosenListActivity** | **Collaborators** |
+| :---: | :---: |
+| Display a list of chosen participants for an event. | EventModel |
+| Provide options for interacting with chosen participants. | Firebase Firestore |
+
+| **CreateEventDialogueFragment** | **Collaborators** |
+| :---: | :---: |
+| Display a dialog for creating or editing event details. | EventModel |
+| Allow customization of event parameters (e.g., title, capacity). | Firebase Firestore |
+
+| **EnrolledListActivity** | **Collaborators** |
+| :---: | :---: |
+| Display a list of enrolled participants for an event. | EventModel |
+| Allow the organizer to interact with enrolled participants. | Firebase Firestore |
+
+| **EnrolledListArrayAdapter** | **Collaborators** |
+| :---: | :---: |
+| Adapt enrolled participant data for display in a list view. | EventModel |
+| Manage UI representation of enrolled participants. | Firebase Firestore |
+
+
 
