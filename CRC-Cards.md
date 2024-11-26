@@ -1,12 +1,11 @@
 * [Link to home page](https://github.com/CMPUT301F24potato0/potato0-project/wiki)
 
 
-| User Class | Collaborators |
+| AdminFacilityDetailsFragment | Collaborators |
 | :---: | :---: |
-| Manage and store user profile | FirebaseService |
-| Manage and store notification settings | ImageHandler |
-| Can join/unjoin waitlist of events | Event |
-| Can accept/deny invitation to events | |
+| Manage the facility details UI fragment for the admin. | AdminFacilitiesFragment|
+| Display and update facility details.e and store notification settings | FacilityModel |
+| | Firebase Firestore |
 
 ___
 
