@@ -19,3 +19,13 @@
 | Maks  | All Admin Stories and testing|  |  |
 | Victor | Help with images stories = 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2, UML and Figma, UX nicer |   |  |
 | Chirayu | making the UX nicer and figure out Firebase Storage |  |  | 
+
+**November 24 - November 30**
+| Name | Plan to do |What's finish | Review |
+| :---: | :---: | :---: | :---: |
+| Edward|  |  |  |
+| Karan |  |  |  |
+| Maxim |  |  |  |
+| Maks  |  |  |  |
+| Victor |   |   |  |
+| Chirayu | Intent Tests and Fixing bugs and edge cases | UI Looks nicer & Redid intent tests almost done |  |
