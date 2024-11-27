@@ -14,7 +14,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| 2.2.2 , UX nicer| 0.2.02.02 |  |
-| Karan |Help with Admin Stories, UML, CRC cards and Figma | CRC cards done. UML done except for multiplicities|  |  |
+| Karan |Help with Admin Stories, UML, CRC cards and Figma | |  |  |
 | Maxim | 1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2 |  |  |
 | Maks  | All Admin Stories and name fetching |  |  |
 | Victor | Help with user stories UX nicer and update javadocs to fulfill the feedback | update javadocs with the feedback, Ux nicer done, helped in user stories  |  |
@@ -24,7 +24,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Update changes to lists in sampling/lottery system, Added removal of entrant status of deleted users |  |
-| Karan | Finish UML and Update Figma  |  |  |
+| Karan | Finish UML and Update Figma  |  CRC cards done. UML done except for multiplicities|  |
 | Maxim | Add UI features, find bugs, find edge cases, Figma | Finished images (1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2) |
 | Maks  | Enrolled events list, Admin intent testing |  Admin stories, name synchronization across lists/profile, admin gallery, removable QR data  |  |
 | Victor | Updating UI, Figma, UML, find bugs  | updating UI, javadocs and update how the program show the dates (deadline etc.)  |  |
