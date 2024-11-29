@@ -37,36 +37,42 @@
 
 | **7. AdminEventDetailsActivity** | **Collaborators** |
 | :---: | :---: |
-| Display detailed information about a specific event for the admin. | EventModel |
-| Allow admins to view or edit event details. | AdminEventsFragment |
-|  | Firebase Firestore |
+| Display detailed information about a specific event for the admin. | AdminEventsFragment |
+| Allow admins to view or edit event details. | Firebase Firestore |
+
 
 | **8. AdminEventsFragment** | **Collaborators** |
 | :---: | :---: |
 | Manage and display a list of events for the admin to interact with. | AdminEventDetailsActivity |
-| Provide UI for adding or modifying events. | EventModel |
-|  | Firebase Firestore |
+| Provide UI for adding or modifying events. | Firebase Firestore |
+
 
 | **9. AdminFacilitiesFragment** | **Collaborators** |
 | :---: | :---: |
 | Manage and display a list of facilities for the admin. | AdminFacilityDetailsFragment |
-| Allow admins to view, add, or edit facility information. | FacilityModel |
+| Allow admins to view, add, or edit facility information. | AdminMainActivity |
 |  | Firebase Firestore |
 
 | **10. EventEntrantActivity** | **Collaborators** |
 | :---: | :---: |
-| Manage activities related to event entrants. | EventModel |
-| Display entrant information and manage their participation. | Firebase Firestore |
+| Manage activities related to event entrants. | ProfileFragment |
+| Display entrant information and manage their participation. | EventModel |
+|  | UserList|
+|  | geo_requirement_dialogue |
+|  | subscribeToTopic |
+|  | unsubscribeFromTopic |
+|  | Firebase Firestore |
 
 | **11. geo_requirement_dialog** | **Collaborators** |
 | :---: | :---: |
-| Handle geolocation requirements for events. | EventModel |
+| Handle geolocation requirements for events. | EventEntrantActivity |
 | Display dialog to manage geolocation-based participation. | Firebase Firestore |
 
 | **12. ProfileFragment** | **Collaborators** |
 | :---: | :---: |
-| Display and update user profile information. | UserModel |
-| Manage user-related operations and data. | Firebase Firestore |
+| Display and update user profile information. | AdminMainActivity |
+| Manage user-related operations and data. | MainActivity |
+|  |EventEntrantActivity|
 
 | **13. qr_code_dialog** | **Collaborators** |
 | :---: | :---: |
