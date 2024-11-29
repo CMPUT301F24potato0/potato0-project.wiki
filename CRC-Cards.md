@@ -133,7 +133,8 @@
 
 | **24. FcmNotificationSender** | **Collaborators** |
 | :---: | :---: |
-| Handle the sending of notifications via Firebase Cloud Messaging. | Firebase Firestore |
+| Handle the sending of notifications via Firebase Cloud Messaging. | SendNotification |
+|  | Firebase Firestore |
 
 | **25. NotificationFragmentAdapter** | **Collaborators** |
 | :---: | :---: |
@@ -142,32 +143,45 @@
 
 | **26. NotificationsFragment** | **Collaborators** |
 | :---: | :---: |
-| Display and manage notifications for the user. | UserModel |
-| Allow users to interact with notifications (e.g., mark as read). | Firebase Firestore |
+| Display and manage notifications for the user. | NotificationFragmentAdapter |
+| Allow users to interact with notifications (e.g., mark as read). | MainActivity |
+|  | Firebase Firestore |
 
 | **27. PushNotificationService** | **Collaborators** |
 | :---: | :---: |
-| Handle the delivery of push notifications to the device. | Firebase Firestore |
+| Handle the delivery of push notifications to the device. | SendNotification |
+|  | Firebase Firestore |
 
 | **28. SendNotification** | **Collaborators** |
 | :---: | :---: |
-| Manage sending custom notifications to users. | UserModel |
-| Allow targeting of specific users or groups. | Firebase Firestore |
+| Manage sending custom notifications to users. | PushNotificationService |
+| Allow targeting of specific users or groups. | FcmNotificationSender |
+|  | SendNotificationDialog |
+|  | EventWaitlistActivity |
+|  | ChosenListActivity |
+|  | Firebase Firestore |
 
 | **29. SendNotificationDialog** | **Collaborators** |
 | :---: | :---: |
-| Display a dialog for sending notifications to users or groups. | UserModel |
+| Display a dialog for sending notifications to users or groups. | SendNotification |
 | Allow the customization and confirmation of notifications. | Firebase Firestore |
+|  | ChosenListActivity |
+|  | EventWaitlistActivity |
+|  | InvitedlistActivity |
+|  | EnrolledlistActivity |
+
 
 | **30. SubscribeToTopic** | **Collaborators** |
 | :---: | :---: |
 | Manage subscription of users to notification topics. | Firebase Firestore |
-| Allow grouping of users for targeted notifications. | UserModel |
+| Allow grouping of users for targeted notifications. | EventEntrantActivity |
+|  | WaitlistedEventsFragment |
 
 | **31. UnsubscribeFromTopic** | **Collaborators** |
 | :---: | :---: |
 | Manage unsubscription of users from notification topics. | Firebase Firestore |
-| Allow users to opt out of specific notifications. | UserModel |
+| Allow users to opt out of specific notifications. | EventEntrantActivity |
+
 
 | **32. CancelledListActivity** | **Collaborators** |
 | :---: | :---: |
