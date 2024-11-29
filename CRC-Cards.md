@@ -6,25 +6,28 @@
 
 | **2. AdminGenericFragment** | **Collaborators** |
 | :---: | :---: |
-| Provide a generic fragment structure for admin-related tasks. | AdminImagesFragment |
-| Serve as a template or superclass for specific admin fragments. | AdminUsersFragment |
+| Provide a generic fragment structure for admin-related tasks. | AdminFacilityDetailsFragment |
+| Serve as a template or superclass for specific admin fragments. | AdminUsersDetailsFragment |
 
 | **3. AdminImagesFragment** | **Collaborators** |
 | :---: | :---: |
 | Handle uploading and displaying images related to admin tasks. | Firebase Firestore |
-| Provide UI and logic for image management. | AdminGenericFragment |
+| Provide UI and logic for image management. | AdminMainActivity |
 
 | **4. AdminMainActivity** | **Collaborators** |
 | :---: | :---: |
 | Manage the main activity logic and navigation for the admin interface. | AdminUsersFragment |
 | Serve as the entry point for admin-related tasks. | AdminEventsFragment |
 |  | Firebase Firestore |
+|  | AdminFacilitiesFragment|
+|  | AdminImagesFragment|
 
 | **5. AdminUserDetailsFragment** | **Collaborators** |
 | :---: | :---: |
 | Display and update details of a specific user in the admin interface. | UserModel |
 | Provide UI interactions for editing user information. | AdminUsersFragment |
 |  | Firebase Firestore |
+
 
 | **6. AdminUsersFragment** | **Collaborators** |
 | :---: | :---: |
