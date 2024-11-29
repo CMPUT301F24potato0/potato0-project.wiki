@@ -76,31 +76,34 @@
 
 | **13. qr_code_dialog** | **Collaborators** |
 | :---: | :---: |
-| Display QR code for event details or participation. | EventModel |
+| Display QR code for event details or participation. | EventOrganizerActivity |
 
 | **14. ScanFragment** | **Collaborators** |
 | :---: | :---: |
-| Provide QR code scanning functionality. | EventModel |
-| Handle scanned data for event participation. | Firebase Firestore |
+| Provide QR code scanning functionality. | EventEntrantActivity |
+| Handle scanned data for event participation. | MainActivity |
+|  | Firebase Firestore |
 
 | **15. WaitlistedEventsFragment** | **Collaborators** |
 | :---: | :---: |
-| Display and manage events where the user is on the waitlist. | EventModel |
-| Allow users to leave or view waitlist details. | Firebase Firestore |
+| Display and manage events where the user is on the waitlist. | MainActivity |
+| Allow users to leave or view waitlist details. | subscribeToTopic |
+|  | Firebase Firestore |
 
 | **16. WaitlistEventAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt waitlist data for display in a list view. | EventModel |
+| Adapt waitlist data for display in a list view. | EventWaitlistActivity |
 | Manage event waitlist entries and their UI representation. | Firebase Firestore |
 
 | **17. EventModel** | **Collaborators** |
 | :---: | :---: |
-| Represent event data, including details and participant lists. | Firebase Firestore |
-| Manage event operations like enrollment, waitlisting, and invitations. | UserModel |
+| Represent event data, including details and participant lists. | UserList |
+| Manage event operations like enrollment, waitlisting, and invitations. | EventEntrantActivity |
+|  | EventOrganizerActivity |
 
 | **18. EventsArrayAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt event data for display in a list view. | EventModel |
+| Adapt event data for display in a list view. | FacilityFragment |
 | Manage event-specific UI in lists. | Firebase Firestore |
 
 | **19. FacilityArrayAdapter** | **Collaborators** |
@@ -111,7 +114,7 @@
 | **20. FacilityModel** | **Collaborators** |
 | :---: | :---: |
 | Represent facility data, including details and capacity. | Firebase Firestore |
-| Manage facility operations like creation and updates. | UserModel |
+| Manage facility operations like creation and updates. | FacilityFragment |
 
 | **21. RemoteUserRef** | **Collaborators** |
 | :---: | :---: |
