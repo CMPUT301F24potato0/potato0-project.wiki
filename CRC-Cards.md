@@ -24,7 +24,7 @@
 
 | **5. AdminUserDetailsFragment** | **Collaborators** |
 | :---: | :---: |
-| Display and update details of a specific user in the admin interface. | UserModel |
+| Display and update details of a specific user in the admin interface. | AdminGenericFragment |
 | Provide UI interactions for editing user information. | AdminUsersFragment |
 |  | Firebase Firestore |
 
@@ -32,7 +32,7 @@
 | **6. AdminUsersFragment** | **Collaborators** |
 | :---: | :---: |
 | Manage a list of users for the admin to view and interact with. | AdminUserDetailsFragment |
-| Provide UI for managing user actions (add/edit/delete). | UserModel |
+| Provide UI for managing user actions (add/edit/delete). | AdminMainActivity |
 |  | Firebase Firestore |
 
 | **7. AdminEventDetailsActivity** | **Collaborators** |
