@@ -57,7 +57,6 @@
 | :---: | :---: |
 | Manage activities related to event entrants. | ProfileFragment |
 | Display entrant information and manage their participation. | EventModel |
-|  | UserList|
 |  | geo_requirement_dialogue |
 |  | subscribeToTopic |
 |  | unsubscribeFromTopic |
@@ -97,9 +96,9 @@
 
 | **17. EventModel** | **Collaborators** |
 | :---: | :---: |
-| Represent event data, including details and participant lists. | UserList |
+| Represent event data, including details and participant lists. | EventOrganizerActivity |
 | Manage event operations like enrollment, waitlisting, and invitations. | EventEntrantActivity |
-|  | EventOrganizerActivity |
+
 
 | **18. EventsArrayAdapter** | **Collaborators** |
 | :---: | :---: |
