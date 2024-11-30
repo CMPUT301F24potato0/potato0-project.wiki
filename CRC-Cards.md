@@ -114,8 +114,9 @@
 
 | **RemoteUserRef** | **Collaborators** |
 | :---: | :---: |
-| Represent a lightweight reference to a user for lists. | UserModel |
+| Represent a lightweight reference to a user for lists. | EventOrganinzerActivity|
 | Store basic user information for events. | Firebase Firestore |
+|  |MainActivity|
 
 | **UserArrayAdapter** | **Collaborators** |
 | :---: | :---: |
@@ -181,82 +182,111 @@
 
 | **CancelledListActivity** | **Collaborators** |
 | :---: | :---: |
-| Display a list of users who have canceled their participation in an event. | EventModel |
-| Provide options for managing canceled participants. | Firebase Firestore |
+| Display a list of users who have canceled their participation in an event. | CancelledListArrayAdapter |
+| Provide options for managing canceled participants. | EventOrganizerActivity |
+|  |SendNotificationDialog|
+|  |Firebase Firestore|
 
 | **CancelledListArrayAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt canceled user data for display in a list view. | EventModel |
+| Adapt canceled user data for display in a list view. | CancelledListActivity |
 | Manage UI representation of canceled participants. | Firebase Firestore |
 
 | **ChosenEntrantsAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt chosen entrant data for display in a list view. | EventModel |
+| Adapt chosen entrant data for display in a list view. | ChosenListActivity |
 | Manage UI representation of chosen participants. | Firebase Firestore |
 
 | **ChosenListActivity** | **Collaborators** |
 | :---: | :---: |
-| Display a list of chosen participants for an event. | EventModel |
+| Display a list of chosen participants for an event. | ChosenEntrantsAdapter |
 | Provide options for interacting with chosen participants. | Firebase Firestore |
+|  | EventOrganizerActivity |
+|  | SendNotificatonDialog |
 
 | **CreateEventDialogueFragment** | **Collaborators** |
 | :---: | :---: |
-| Display a dialog for creating or editing event details. | EventModel |
+| Display a dialog for creating or editing event details. | facilityFragment |
 | Allow customization of event parameters (e.g., title, capacity). | Firebase Firestore |
 
 | **EnrolledListActivity** | **Collaborators** |
 | :---: | :---: |
-| Display a list of enrolled participants for an event. | EventModel |
+| Display a list of enrolled participants for an event. | EnrolledListArrayAdapter |
 | Allow the organizer to interact with enrolled participants. | Firebase Firestore |
+|  | EventOrganizerActivity |
+|  | SendNotificatonDialog |
 
 | **EnrolledListArrayAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt enrolled participant data for display in a list view. | EventModel |
+| Adapt enrolled participant data for display in a list view. | EnrolledListActivity |
 | Manage UI representation of enrolled participants. | Firebase Firestore |
 
 | **EventOrganizerActivity** | **Collaborators** |
 | :---: | :---: |
-| Manage organizer-specific tasks for an event. | EventModel |
+| Manage organizer-specific tasks for an event. | qr_code_dialogue |
 | Provide UI to interact with event participants and details. | Firebase Firestore |
+|  | EventWaitlistActivity |
+|  | InvitedListActivity |
+|  | CancelledListActivity |
+|  | EnrolledListActivity |
+|  | EventModel|
+|  | FacilityFragment |
+|  | RemoteUserRef |
+|  | UserModel |
 
 | **EventWaitlistActivity** | **Collaborators** |
 | :---: | :---: |
-| Display and manage the event waitlist. | EventModel |
+| Display and manage the event waitlist. | EventOrganizerActivity |
 | Provide functionality to draw samples from the waitlist. | Firebase Firestore |
+|  | SendNotificationDialog |
+|  | SendNotification |
+|  | WaitlistEventAdapter |
+|  | ChosenListActivity |
 
 | **FacilityDetailsDialogueFragment** | **Collaborators** |
 | :---: | :---: |
-| Display a dialog to create or edit facility details. | FacilityModel |
+| Display a dialog to create or edit facility details. | FacilityFragment |
 | Allow customization of facility parameters. | Firebase Firestore |
 
 | **InvitedListActivity** | **Collaborators** |
 | :---: | :---: |
-| Display a list of users invited to an event. | EventModel |
-| Provide options for interacting with invited participants. | Firebase Firestore |
+| Display a list of users invited to an event. | InvitedListArrayAdapter |
+| Provide options for interacting with invited participants. | EventOrganizerActivity |
+|  | SendNotificationDialog|
 
 | **InvitedListArrayAdapter** | **Collaborators** |
 | :---: | :---: |
-| Adapt invited participant data for display in a list view. | EventModel |
+| Adapt invited participant data for display in a list view. | InvitedListActivity |
 | Manage UI representation of invited participants. | Firebase Firestore |
 
 | **LotterySystem** | **Collaborators** |
 | :---: | :---: |
-| Perform random selection of entrants from a list. | EventModel |
+| Perform random selection of entrants from a list. | ChosenListActivity |
 | Handle sampling logic for event lotteries. | Firebase Firestore |
 
 | **NumberPickerDialogFragment** | **Collaborators** |
 | :---: | :---: |
-|  |  |
-|  | Firebase Firestore |
+| The user can select a specific number of people for sampling | ChosenListActivity  |
+| based on their choice | Firebase Firestore |
 
 | **FacilityFragment** | **Collaborators** |
 | :---: | :---: |
-| Manage facilities associated with the current user. | FacilityModel |
+| Manage facilities associated with the current user. | FacilityDetailsDialogueFragment |
 | Display a list of events linked to a facility. | Firebase Firestore |
+|  | CreateEventDialogueFragment |
+|  | EventsArrayAdapter |
+|  | FacilityModel |
+|  | EventsOrganizerActivity |
+|  | MainActivity |
 
 | **MainActivity** | **Collaborators** |
 | :---: | :---: |
 | Serve as the main entry point for the app. | UserModel |
-| Manage navigation and user authentication. | Firebase Firestore |
+| Manage navigation and user authentication. | RemoteUserRef |
+|  | FacilityFragment |
+|  | NotificationFragment |
+|  | WaitlistedEventsFragment |
+|  | ProfileFragment |
+|  | ScanFragment |
 
 
