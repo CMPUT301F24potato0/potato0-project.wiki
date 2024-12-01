@@ -31,9 +31,14 @@
 | Chirayu | Intent Tests and Fixing bugs and edge cases | UI Looks nicer & Redid intent tests almost done |  |
 
 # User Sequences and Mockups
+**Sequence**
 ![Frame 4](https://github.com/user-attachments/assets/3969d67e-f780-459b-8e39-adda917fa09e)
+
+**User Mockup**
 ![User Mockup](https://github.com/user-attachments/assets/edac1e0c-b9ca-4da1-96bd-5f56d72287a9)
+**Organizer Mockups**
 ![Organizer mockups](https://github.com/user-attachments/assets/91ba3e0c-c63b-4904-975a-bc014669b4b9)
+**Admin Mockups**
 ![Admin Mockups](https://github.com/user-attachments/assets/65668253-b18e-4280-ba57-4df2e4fbc6be)
 
 
