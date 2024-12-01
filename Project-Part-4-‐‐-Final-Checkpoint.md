@@ -39,6 +39,5 @@
 **Organizer Mockups**
 ![Organizer mockups](https://github.com/user-attachments/assets/91ba3e0c-c63b-4904-975a-bc014669b4b9)
 **Admin Mockups**
-![Admin Mockups](https://github.com/user-attachments/assets/65668253-b18e-4280-ba57-4df2e4fbc6be)
-
+![Admin Mockups](https://github.com/user-attachments/assets/b459dc45-c37f-4cde-bc20-68576003c5f7)
 
