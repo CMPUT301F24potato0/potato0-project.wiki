@@ -30,3 +30,4 @@
 | Victor | Updating UI, Figma, UML, find bugs  | updating UI, javadocs and update how the program show the dates (deadline etc.)  |  |
 | Chirayu | Intent Tests and Fixing bugs and edge cases | UI Looks nicer & Redid intent tests almost done |  |
 
+![Frame 4](https://github.com/user-attachments/assets/3969d67e-f780-459b-8e39-adda917fa09e)
