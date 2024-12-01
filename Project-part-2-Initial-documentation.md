@@ -5,7 +5,7 @@ This page links the initial planning for the product.
 The documentation includes:
 
 * [Product Backlog](https://github.com/orgs/CMPUT301F24potato0/projects/3)
-* [UI mockups & Storyboard Sequences](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UI-Mockups-and-Sequences#ui-mock-ups)
+* [UI mockups & Storyboard Sequences](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UI-Mockups-and-Sequences-%E2%80%90%E2%80%90-Part-2)
 * [Story Points and Risk Levels](#story-points)
 * [CRC Cards](https://github.com/CMPUT301F24potato0/potato0-project/wiki/CRC-Cards)
 
