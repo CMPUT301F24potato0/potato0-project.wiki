@@ -24,7 +24,7 @@
 | Name | Plan to do |What's finish | Review |
 | :---: | :---: | :---: | :---: |
 | Edward| Update changes to lists in sampling/lottery system, 01.04.02 | Update changes to lists in sampling/lottery system, Added removal of entrant status of deleted users |  |
-| Karan | Finish UML and Update Figma  |  CRC cards done. UML done except for multiplicities|  |
+| Karan | Finish UML and Update Figma  |  CRC cards done. UML done. Figma Done |  |
 | Maxim | Add UI features, find bugs, find edge cases, Figma | Finished images (1.3.1, 1.3.2, 1.3.3, 2.4.1, 2.4.2) |
 | Maks  | Enrolled events list, Admin intent testing |  Admin stories, name synchronization across lists/profile, admin gallery, removable QR data  |  |
 | Victor | Updating UI, Figma, UML, find bugs  | updating UI, javadocs and update how the program show the dates (deadline etc.)  |  |
