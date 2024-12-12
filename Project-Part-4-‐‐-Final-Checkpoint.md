@@ -1,3 +1,5 @@
+# UML
+[Link](https://github.com/CMPUT301F24potato0/potato0-project/wiki/UML-%E2%80%90%E2%80%90-Part-4)
 # Weekly Sprints
 
 **November 11 - November 15**
