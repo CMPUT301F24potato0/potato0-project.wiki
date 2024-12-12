@@ -39,10 +39,7 @@ Hazel Campbell (Professor)
 
 # Project Part 2
 * [Initial Documentation](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-part-2-Initial-documentation)
-This page contains the CRC cards, UI Mockups, Project Backlog link, Description of Story points and Risk Levels, and Storyboard Sequences
-
-
 # Project Part 3
-[Half way checkpoint](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-Part-3-%E2%80%90%E2%80%90-Halfway-Checkpoint/)
+* [Half way checkpoint](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-Part-3-%E2%80%90%E2%80%90-Halfway-Checkpoint/)
 # Final Checkpoint
-[Final checkpoint](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint)
+* [Final checkpoint](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint)
