@@ -43,5 +43,5 @@ This page contains the CRC cards, UI Mockups, Project Backlog link, Description 
 
 
 # Project Part 3
-
+[Half way check point](https://github.com/CMPUT301F24potato0/potato0-project/wiki/Project-Part-3-%E2%80%90%E2%80%90-Halfway-Checkpoint/)
 # Final Checkpoint
